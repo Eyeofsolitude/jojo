@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Be My Valentine</title>
+
+<style>
+body {
+    background: pink;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.container {
+    background: #ffe6f0;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #ff4d88;
+}
+
+img {
+    width: 150px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#yes {
+    background: #ff66b2;
+    color: white;
+}
+
+#no {
+    background: #ffd6e8;
+    color: black;
+}
+
+#message {
+    color: red;
+    margin-top: 15px;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <img src="https://i.imgur.com/8Km9tLL.png">
+    <h1>هاجر، تقبلين تكونين فالنتايني؟<h1>
+
+    <button id="yes" onclick="yesClick()">Yes</button>
+    <button id="no" onclick="noClick()">No</button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+let noSize = 18;
+
+function noClick() {
+    noSize += 6;
+    let noBtn = document.getElementById("no");
+    noBtn.style.fontSize = noSize + "px";
+    noBtn.style.background = "red";
+    noBtn.style.color = "white";
+
+    document.getElementById("message").innerText = "Wrong answer";
+}
+
+function yesClick() {
+    document.body.innerHTML = `
+        <h1 style="color:#ff4d88; margin-top:150px;">
+        Yay 💗 I love you
+        </h1>
+    `;
+}
+</script>
+
+</body>
+</html>
